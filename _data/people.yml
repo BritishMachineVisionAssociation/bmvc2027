@@ -3,27 +3,36 @@ organisers:
     img: /assets/images/mugshots/michael_yang.jpg
     url: "https://sites.google.com/site/michaelyingyang"
     job: General Chair
+    affiliation: University of Bath
   - name: Peter Hall
     img: /assets/images/mugshots/peter_hall.jpg
     url: "https://researchportal.bath.ac.uk/en/persons/peter-hall/"
     job: General Chair
+    affiliation: University of Bath
 
   - name: Davide Moltisanti
     img: /assets/images/mugshots/davide_moltisanti.jpg
     url: "https://researchportal.bath.ac.uk/en/persons/davide-moltisanti/"
     job: Programme Chair
+    affiliation: University of Bath
+    
   - name: Vinay Namboodiri
     img: /assets/images/mugshots/vinay_namboodiri.jpg
     url: "https://vinaypn.github.io/"
     job: Programme Chair
+    affiliation: University of Bath
+    
   - name: Margret Keuper
     img: /assets/images/mugshots/margret_keuper.jpg
     url: "https://www.uni-mannheim.de/dws/people/professors/prof-dr-ing-margret-keuper/"
     job: Programme Chair
+    affiliation: University of Mannheim 
+    
   - name: Hedvig Kjellström
     img: /assets/images/mugshots/hedvig_kjellstrom.jpg
     url: "https://www.kth.se/profile/hedvig"
     job: Programme Chair
+    affiliation: KTH Sweden
 
 
 old-organisers:
