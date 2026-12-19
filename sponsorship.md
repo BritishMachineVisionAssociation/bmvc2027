@@ -22,19 +22,15 @@ permalink: /sponsorship/
 {% endfor %}
 </div>
 {% endfor %}
-<!--</div>-->
+
 
 {% endcomment %}
 
 <h3 class="mt-3">Sponsorship Opportunities</h3>
+<p>
+Sponsoring BMVC {{site.year}} is a great opportunity to showcase your company's work throughout the conference. As a sponsor, you will be provided with a platform to promote your business and work, and numerous opportunities will be available to engage with academic and industrial researchers in the field to explore potential future collaborations. We are open to customising the sponsorship package to best suit your needs. More details will be released soon.
+</p>
 
-<p class="mt-3" align="center"><strong>
-            There are various sponsorship opportunities at {{site.short-title}}; please get in touch with <a href="mailto:martin.fergie@manchester.ac.uk">Martin Fergie</a> to discuss sponsoring the conference.
-        </strong></p>
-
-<p><b>
-    Our intention is to provide sponsors with a joint opportunity at the <a href="{{site.bmva-event-url}}">BMVA September event</a> where sponsors will have the option of hosting a stall and in-person events.
-</b></p>
 
 {% comment %}
 

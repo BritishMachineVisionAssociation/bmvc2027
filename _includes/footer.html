@@ -1,7 +1,7 @@
 <div class="container">
 	<div class="row align-items-center footer-row">
 		<div class="col-xs-6 col-sm-6 col-lg-3 pb-2 pt-2">
-			© <b>{{ site.brand }}</b><br />
+			© <b>BMVC&thinsp;{{site.year}}</b><br />
 			<a href="mailto:{{ site.email }}">{{ site.email }}</a>
 		</div>
 		<div class="col-xs-6 col-sm-6 col-lg-4 col-xl-4 pb-2 pt-2">
@@ -10,11 +10,8 @@
 		</div>
 		<div class="w-100 d-xs-block d-lg-none"></div>
 		<div class="col-xs-12 col-sm-12 col-lg-5 col-xl-5 pb-2 pt-2">
-			<b>{{ site.formatted-title }}<br />
-			{{ site.dates }}
-			<!--<br />Senior Lecturer in Visual Computing and Machine Learning,
-			<br class="d-none d-sm-block d-md-none d-lg-block d-xl-none"/> University of Bath-->
+			<b>The {{site.edition}}<sup>{{site.edition_sup}}</sup> British Machine Vision Conference<br />
+			{{site.startday}}<sup>{{site.startday_sup}}</sup> {{site.startmonth}} – {{site.endday}}<sup>{{site.endday_sup}}</sup> {{site.endmonth}}
 		</div>
 	</div>
-	<!--<span class="text-muted">© 2019 Copyright: Neill Campbell</span>-->
 </div>

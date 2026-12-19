@@ -1,32 +1,30 @@
 organisers:
-  - name: Neill Campbell
-    img: /assets/images/mugshots/neill_campbell_headshot.jpg
-    url: "https://www.ndfcampbell.org/"
+  - name: Michael Yang
+    img: /assets/images/mugshots/michael_yang.jpg
+    url: "https://sites.google.com/site/michaelyingyang"
     job: General Chair
-  - name: Yi-Zhe Song
-    img: /assets/images/mugshots/song.jpg
-    url: "http://personal.ee.surrey.ac.uk/Personal/Y.Song/"
+  - name: Peter Hall
+    img: /assets/images/mugshots/peter_hall.jpg
+    url: "https://researchportal.bath.ac.uk/en/persons/peter-hall/"
+    job: General Chair
+
+  - name: Davide Moltisanti
+    img: /assets/images/mugshots/davide_moltisanti.jpg
+    url: "https://researchportal.bath.ac.uk/en/persons/davide-moltisanti/"
     job: Programme Chair
-  - name: Karteek Alahari
-    img: /assets/images/mugshots/karteek.jpg
-    url: "https://thoth.inrialpes.fr/people/alahari/"
+  - name: Vinay Namboodiri
+    img: /assets/images/mugshots/vinay_namboodiri.jpg
+    url: "https://vinaypn.github.io/"
     job: Programme Chair
-  - name: Stefan Leutenegger
-    img: /assets/images/mugshots/sleutenegger.png
-    url: "http://www.srl.in.tum.de/"
+  - name: Margret Keuper
+    img: /assets/images/mugshots/margret_keuper.jpg
+    url: "https://www.uni-mannheim.de/dws/people/professors/prof-dr-ing-margret-keuper/"
     job: Programme Chair
-  - name: Laura Sevilla
-    img: /assets/images/mugshots/laura.png
-    url: "https://laurasevilla.me/"
+  - name: Hedvig Kjellström
+    img: /assets/images/mugshots/hedvig_kjellstrom.jpg
+    url: "https://www.kth.se/profile/hedvig"
     job: Programme Chair
-  - name: Stuart James
-    img: /assets/images/mugshots/stuart_james.png
-    url: "https://stuart-james.com/"
-    job: Programme Chair
-  - name: Tu Bui
-    img: /assets/images/mugshots/tu-bui.jpg
-    url: "https://www.surrey.ac.uk/people/tu-bui"
-    job: Programme Chair
+
 
 old-organisers:
   - name: Dr Oisin Mac Aodha

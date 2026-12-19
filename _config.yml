@@ -15,33 +15,37 @@
 # in the templates via {{ site.myvariable }}.
 
 
-# BMVC2021 colours:
-# #9E005D
-# 158, 0, 93
-# #7F004B
-# #5F003B
-# #DC0082
-
-
 timezone: Europe/London
-title: The 32nd British Machine Vision (Virtual) Conference 2021
-formatted-title: The 32<sup>nd</sup> British Machine Vision Conference
-brand: BMVC&thinsp;2021
-short-title: "BMVC 2021"
-conf_year: 2021
-email: bmvc2021_pcs@googlegroups.com
+city: Bath
+colour: A78962
+colour_hover: A76638
+
+edition: 38
+edition_sup: th
+
+year: 2027
+startmonth: # Omit if same as endmonth
+endmonth: September
+startday: 13
+startday_sup: th
+endday: 16
+endday_sup: 16
+
+
+#email: 2027@bmva.org
+title: The 38th British Machine Vision Conference 2027
+short-title: BMVC 2027
 description: >- # this means to ignore newlines until "baseurl:"
-  The website for the 32nd British Machine Vision Conference, 22nd - 25th November 2021.
-#baseurl: "/BMVC2021" #"/~nc537/bmvc_test" # "/bmva-website" # the subpath of your site, e.g. /blog
-#url: "https://britishmachinevisionassociation.github.io" #"http://cs.bath.ac.uk" # the base hostname & protocol for your site, e.g. http://example.com
-#baseurl: "/"
-#url: "http://bmvc2021.ndfcampbell.org"
+  The website for the 38th British Machine Vision Conference, 13th–16th September 2027.
+
 baseurl: ""
-url: "https://www.bmvc2021.com"
-conf-url: "https://www.bmvc2021.com/"
-chat-url: "https://chat.bmvc2021-conference.com"
+url: "https://bmvc2027.bmva.org/"
+conf-url: "https://bmvc2027.bmva.org/"
+
+
+#chat-url: "https://chat.bmvc2021-conference.com"
 logo: "/assets/images/layout/bmvc-logo.png"
-pc-email: "bmvc2021_pcs@googlegroups.com"
+#pc-email: "bmvc2021_pcs@googlegroups.com"
 twitter_username: BMVCconf
 github_username:  BritishMachineVisionAssociation
 #facebook_username: thebmva
@@ -49,10 +53,8 @@ github_username:  BritishMachineVisionAssociation
 
 deadline-time: "23:59 GMT"
 
-cmt-url: "https://cmt3.research.microsoft.com/BMVC2021/"
-bmva-event-url: "https://britishmachinevisionassociation.github.io/meetings/21-09-06-september-event"
-
-dates: 22nd - 25th November 2021
+#cmt-url: "https://cmt3.research.microsoft.com/BMVC2021/"
+#bmva-event-url: "https://britishmachinevisionassociation.github.io/meetings/21-09-06-september-event"
 
 author: BMVC PCs
 

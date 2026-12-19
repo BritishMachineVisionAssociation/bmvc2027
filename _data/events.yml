@@ -1,38 +1,19 @@
-# Events
+# These appear on sidebar of home page, not dates page
 
-- type: Paper Abstract Deadline
-  title: 
-  date: 2021-06-18
-
-- type: Paper Submission Deadline
-  title: 
-  date: 2021-06-25
-
-- type: Supplemental Material Deadline
-  title: 
-  date: 2021-07-02
-
-- type: BMVC Registration Opens
-  title: 
-  date: 2021-11-05
-
-- type: BMVC Virtual Conference Starts
-  title: 
-  date: 2021-11-22
-
-- type: BMVC Virtual Conference Ends
-  title: 
-  date: 2021-11-25
-
-
-# - type: Virtual Conference Video Submission
-#   title: 
-#   date: 2020-08-20
-
-# - type: Deadline for Event Enabling Fees
-#   title: 
-#   date: 2020-08-27
-
-# - type: BMVC Virtual Conference Starts
-#   title: 
-#   date: 2021-11-22
+deadlines:
+  - title: Paper Registration
+    date: 2027-03-19
+    tags:
+      - key: authors
+  - title: Paper Submission (inc. supplementary)
+    date: 2027-03-26
+    tags:
+      - key: authors
+  - title: Conference Starts
+    date: 2027-09-13
+    tags:
+      - key: everyone
+  - title: Conference Ends
+    date: 2027-09-16
+    tags:
+      - key: everyone
