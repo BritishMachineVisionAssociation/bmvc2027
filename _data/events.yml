@@ -1,14 +1,14 @@
 # These appear on sidebar of home page, not dates page
 
 deadlines:
-  - title: Paper Registration
-    date: 2027-03-19
-    tags:
-      - key: authors
-  - title: Paper Submission (inc. supplementary)
-    date: 2027-03-26
-    tags:
-      - key: authors
+  #- title: Paper Registration
+  #  date: 2027-03-19
+  #  tags:
+  #    - key: authors
+ # - title: Paper Submission (inc. supplementary)
+ #   date: 2027-03-26
+ #   tags:
+ #     - key: authors
   - title: Conference Starts
     date: 2027-09-13
     tags:
