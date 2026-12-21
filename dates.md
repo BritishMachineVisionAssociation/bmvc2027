@@ -33,7 +33,7 @@ permalink: /dates/
                   <span class="badge {{badge-color}} mt-2 mb-2" style="font-weight: normal;">{{ tag.key | downcase }}</span>
                 {% endfor %}
             </td>
-            <td>{{item.date | date: '%A %e %b %Y'}}</td>
+            <td>{% if item.date %}{{item.date | date: '%A %e %b %Y'}}{% else %}TBC{% endif %}</td>
         </tr>
     {% endfor %}
   </tbody>
